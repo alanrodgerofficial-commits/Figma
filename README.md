@@ -32,8 +32,9 @@ Publish the website in the given URL.
 ## DESIGN TOOL:
 Figma
 
-## CODE:
+## INPUT:
 
+<img width="1073" height="728" alt="Screenshot 2026-12-09 140225" src="https://github.com/user-attachments/assets/4f3e0a9d-cefc-435f-9be3-c9ab579c0e4d" />
 
 ## OUTPUT:
 ~~~
